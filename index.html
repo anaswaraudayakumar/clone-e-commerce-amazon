@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazone-clone</title>
+    <!-- cdn of tailwind -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- cdn of fontawsome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <nav
+            class="bg-[#0F1111] h-16  flex flex-wrap justify-between md:justify-evenly px-2 md:px-0 items-center text-white text-sm ">
+            <a href="#" class="border border-transparent p-1 hover:border-white">
+                <img src="./assets/amazon_logo.png" alt="/" class="w-24 h-10 py-1">
+            </a>
+            <div class="hidden md:block border border-transparent p-1 hover:border-white">
+                <p class="text-xs">Deliver to</p>
+                <div class="flex items-center gap-1">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p class="font-bold">India</p>
+                </div>
+            </div>
+            <div class="text-black flex h-10 p-1">
+                <select class=" bg-[#E6E6E6] text-black px-2 rounded-lg rounded-r-none">
+                    <option>All</option>
+                </select>
+                <input class="bg-white " type="text" placeholder="Search Amazon"
+                    class="w-full md:w-[45%] lg:w-[55%] pl-2 text-base">
+                <div class="bg-orange-300 rounded-lg rounded-l-none p-2">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+            <div class="hidden lg:flex border border-transparent p-3 hover:border-white m-1">
+                <img src="./assets/USFlag.png" alt="" class="h-4 w-5">
+                <select name="" id="">
+                    <option value="" class="bg-tranparent font-bold ">En</option>
+                </select>
+            </div>
+            <div class="hidden md:block border border-transparent p-1 hover:border-white">
+                <p class="text-xs pl-1">Hello, sign in</p>
+                <select class="bg-tranparent font-bold" name="" id="">
+                    <option value="">
+                        Accounts &Lists</option>
+                </select>
+            </div>
+            <div class="border border-transparent p-1 hover:border-white">
+                <p class="text-xs">Return</p>
+                <p class="font-bold">& Orders</p>
+
+            </div>
+            <div class=" hidden md:block flex items-center border border-transparent p-1 hover:border-white">
+                <i class="fa-solid fa-cart-shopping fa-2xl"></i>
+                <p class="font-bold pt-2">Cart</p>
+            </div>
+        </nav>
+        <div class="overflow-x-auto whitespace-nowrap bg-[#222F3D] h-10 flex items-center text-white text-sm pl-4">
+            <div class="flex items-center gap-1 border border-transparent p-1 hover:border-white">
+                <i class="fa-solid fa-bars fa-lg"></i>
+                <p>All</p>
+            </div>
+            <ul class="flex items-center">
+                <li class="gap-2 border border-transparent p-2 hover:border-white">Today's Deals</li>
+                <li class="gap-2 border border-transparent p-2 hover:border-white">Customer Services</li>
+                <li class="gap-2 border border-transparent p-2 hover:border-white">Register</li>
+                <li class="gap-2 border border-transparent p-2 hover:border-white">Gift Cards</li>
+                <li class="gap-2 border border-transparent p-2 hover:border-white">Sell</li>
+            </ul>
+        </div>
+
+    </header>
+    <main class="bg-[#E6E6E6] pb-5">
+        <div class="bg-[url(./assets/banner.jpg)] bg-cover h-40 sm:h-56 md:h-72 lg:h-96 xl:h-[28rem] w-full"></div>
+        <div class=" grid grid-cols-2 md:grid-cols-4 md:grid-rows-2 gap-2 px-4">
+            <div class="bg-white p-4">
+                <div>
+                    <h2 class="text-xl font-bold">Bulk order discounts + Up to 18% GST savings</h2>
+                    <div class="grid grid-cols-2  gap-2">
+                        <div>
+                            <img class="my-3" src="./assets/offer1.jpg" alt="">
+                            <p class="text-xs p-3 ">Laptops Up to 45% off</p>
+                        </div>
+                        <div>
+                            <img class="my-3" src="./assets/offer2.jpg" alt="">
+                            <p class="text-xs p-3">Kitchen appliances Up to 60% off</p>
+                        </div>
+                        <div>
+                            <img class="my-3" src="./assets/offer3.jpg" alt="">
+                            <p class="text-xs ">Min.50% off for office furniture</p>
+                        </div>
+                        <div>
+                            <img class="my-3 h-34" src="./assets/offer4.jpg" alt="">
+                            <p class="text-xs  ">Up to 60% off for Bussiness </p>
+                        </div>
+                    </div>
+                    <p class="text-[#007185] text-xs  md:pt-">See more</p>
+
+                </div>
+            </div>
+            <div class="bg-white p-4">
+                <div>
+                    <h2 class="text-xl font-bold pb-6 md:pb-7">Revamp your home in style</h2>
+                    <div class="grid grid-cols-2  gap-2">
+                        <div>
+                            <img class="my-3" src="./assets/offer5.jpg" alt="">
+                            <p class="text-xs ">Cushion covers, bedsheets & more </p>
+                        </div>
+                        <div>
+                            <img class="my-3" src="./assets/offer6.jpg" alt="">
+                            <p class="text-xs">figurine,vases & more</p>
+                        </div>
+                        <div class="pt-4 md:pt-6">
+                            <img class="my-3 " src="./assets/offer7.jpg" alt="">
+                            <p class="text-xs ">Home storage</p>
+                        </div>
+                        <div class="pt-4 md:pt-6">
+                            <img class="my-3  " src="./assets/offer8.jpg" alt="">
+                            <p class="text-xs ">Lighting solutions </p>
+                        </div>
+                    </div>
+                    <p class="text-[#007185] text-xs p   ">See more</p>
+
+                </div>
+            </div>
+            <div class="bg-white p-4">
+                <div>
+                    <h2 class="text-xl font-bold">Appliances for your home| Up to 55% off</h2>
+                    <div class="grid grid-cols-2 gap-2">
+                        <div>
+                            <img class="my-3" src="./assets/offer9.jpg" alt="">
+                            <p class="text-xs ">Air Conditioners </p>
+                        </div>
+                        <div>
+                            <img class="my-3" src="./assets/offer10.jpg" alt="">
+                            <p class="text-xs">Refrigerators</p>
+                        </div>
+                        <div class="pt-4 md:pt-6">
+                            <img class="my-3" src="./assets/offer11.jpg" alt="">
+                            <p class="text-xs ">Microwaves</p>
+                        </div>
+                        <div class="pt-4 md:pt-7">
+                            <img class="my-3 h-29 md:h-36  " src="./assets/offer12.jpg" alt="">
+                            <p class="text-xs pt-4">Washing Machines </p>
+                        </div>
+                    </div>
+                    <p class="text-[#007185] text-xs pt-5 md:pb-12">See more</p>
+
+                </div>
+            </div>
+            <div class="bg-white p-4">
+                <div>
+                    <h2 class="text-xl font-bold">Starting ₹49 | Deals on home essentials </h2>
+                    <div class="grid grid-cols-2  gap-2">
+                        <div>
+                            <img class="my-3 h-29 md:h-34" src="./assets/offer13.jpg" alt="">
+                            <p class="text-xs ">Cleaning supplies</p>
+                        </div>
+                        <div>
+                            <img class="my-3" src="./assets/offer14.jpg" alt="">
+                            <p class="text-xs">Bathroom Accessories</p>
+                        </div>
+                        <div>
+                            <img class="my-3 h-29 md:h-34" src="./assets/offer15.jpg" alt="">
+                            <p class="text-xs ">Home tools</p>
+                        </div>
+                        <div>
+                            <img class="my-3  " src="./assets/offer16.jpg" alt="">
+                            <p class="text-xs ">Wallpapers </p>
+                        </div>
+                    </div>
+                    <p class="text-[#007185] text-xs  pt-5 md:pt-12 ">See more</p>
+
+                </div>
+            </div>
+            <div class="bg-white p-4">
+                <div>
+                    <h2 class="text-xl font-bold pb-5">Starting ₹149 | Headphones </h2>
+                    <div class="grid grid-cols-2 gap-2">
+                        <div>
+                            <img class="my-3 pt-6" src="./assets/offer21.png" alt="">
+                            <p class="text-xs pb-5 ">Starting ₹249 | boAt</p>
+                        </div>
+                        <div>
+                            <img class="my-3" src="./assets/offer22.jpg" alt="">
+                            <p class="text-xs">Starting ₹349| boult </p>
+                        </div>
+                        <div>
+                            <img class="my-3 pt-6" src="./assets/offer23.png" alt="">
+                            <p class="text-xs ">Starting ₹649 | Noise </p>
+                        </div>
+                        <div class="pt-5">
+                            <img class="my-3 h-34" src="./assets/offer24.jpg" alt="">
+                            <p class="text-xs">Starting ₹899| Sony </p>
+                        </div>
+                    </div>
+                    <p class="text-[#007185] text-xs pt-10">See more</p>
+
+                </div>
+            </div>
+            <div class="bg-white p-4">
+                <div>
+                    <h2 class="text-xl font-bold">Up to 50% off| Baby care & Toys |Amazone Brands </h2>
+                    <div class="grid grid-cols-2  gap-2">
+                        <div>
+                            <img class="my-3" src="./assets/offer25.jpg" alt="">
+                            <p class="text-xs ">Up to 50% off| Baby diapers & wipes</p>
+                        </div>
+                        <div>
+                            <img class="my-3" src="./assets/offer26.jpg" alt="">
+                            <p class="text-xs">Up to 50% off| Ride ons </p>
+                        </div>
+                        <div>
+                            <img class="my-3" src="./assets/offer27.jpg" alt="">
+                            <p class="text-xs ">Starting ₹649 |RC cars </p>
+                        </div>
+                        <div>
+                            <img class="my-3 " src="./assets/offer28.jpg" alt="">
+                            <p class="text-xs  ">Up to 50% off| Baby safty essentials </p>
+                        </div>
+                    </div>
+                    <p class="text-[#007185] text-xs">See more</p>
+
+                </div>
+            </div>
+            <div class="bg-white p-4">
+                <div>
+                    <h2 class="text-xl font-bold">Starting ₹199| Amazon Brands & more </h2>
+                    <div class="grid grid-cols-2  gap-2">
+                        <div>
+                            <img class="my-3 object-contain" src="./assets/offer29.jpg" alt="">
+                            <p class="text-xs ">Starting ₹199| Bedsheets</p>
+                        </div>
+                        <div>
+                            <img class="my-3" src="./assets/offer210.jpg" alt="">
+                            <p class="text-xs">Starting ₹199| Curtains </p>
+                        </div>
+                        <div>
+                            <img class="my-3" src="./assets/offer211.jpg" alt="">
+                            <p class="text-xs ">Min. 40% off | Ironing board & more </p>
+                        </div>
+                        <div>
+                            <img class="my-3 h-29 w-30 md:w-34 md:h-35" src="./assets/offer212.jpg" alt="">
+                            <p class="text-xs  ">Up to 60% off| Home decors </p>
+                        </div>
+                    </div>
+                    <p class="text-[#007185] text-xs">See more</p>
+
+                </div>
+            </div>
+            <div class="bg-white p-4">
+                <h2 class="text-xl font-bold">
+                    Automotive Essentials | Up to 60% off
+                </h2>
+
+                <div class="grid grid-cols-2 gap-2">
+                    <div>
+                        <img class="my-3 w-full object-contain" src="./assets/offer213.jpg" alt="Cleaning accessories">
+                        <p class="text-xs">Cleaning Accessories</p>
+                    </div>
+
+                    <div>
+                        <img class="my-3 w-full object-contain" src="./assets/offer214.jpg" alt="Tyre and rim care">
+                        <p class="text-xs">Tyre & Rim Care</p>
+                    </div>
+
+                    <div>
+                        <img class="my-3 w-full object-contain" src="./assets/offer215.jpg" alt="Helmets">
+                        <p class="text-xs">Helmets</p>
+                    </div>
+
+                    <div>
+                        <img class="my-3 w-full object-contain" src="./assets/offer216.jpg" alt="Vacuum cleaner">
+                        <p class="text-xs">Vacuum Cleaner</p>
+                    </div>
+                </div>
+
+                <p class="text-[#007185] text-xs mt-2 cursor-pointer hover:underline">
+                    See more
+                </p>
+            </div>
+
+        </div>
+    </main>
+    <div class="border-t border-gray-300 my-6"></div>
+
+    <div class="flex flex-col items-center text-center gap-2 py-4">
+        <h1 class="text-lg font-semibold">
+            See personalized recommendations
+        </h1>
+
+        <a href="#"
+            class="bg-[#FFD814] hover:bg-[#F7CA00] text-sm font-semibold px-24 py-1 rounded-full border border-[#FCD200]">
+            Sign in
+        </a>
+        <div class="flex gap-1 text-xs">
+            <p>New customer?</p>
+            <a href="#" class="text-blue-600 hover:underline">
+                Start here
+            </a>
+        </div>
+    </div>
+
+    <div class="border-t border-gray-300 my-6"></div>
+
+
+    <footer class="bg-[#232F3E] text-white">
+        <!-- Top footer links -->
+        <div class="max-w-6xl mx-auto px-6 py-10">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-sm">
+
+                <!-- Column 1 -->
+                <div>
+                    <h3 class="font-bold mb-2">Get to Know Us</h3>
+                    <ul class="space-y-1 text-gray-300">
+                        <li>About Amazon</li>
+                        <li>Careers</li>
+                        <li>Press Releases</li>
+                        <li>Amazon Science</li>
+                    </ul>
+                </div>
+
+                <!-- Column 2 -->
+                <div>
+                    <h3 class="font-bold mb-2">Connect with Us</h3>
+                    <ul class="space-y-1 text-gray-300">
+                        <li>Facebook</li>
+                        <li>Twitter</li>
+                        <li>Instagram</li>
+                    </ul>
+                </div>
+
+                <!-- Column 3 -->
+                <div>
+                    <h3 class="font-bold mb-2">Make Money with Us</h3>
+                    <ul class="space-y-1 text-gray-300">
+                        <li>Sell on Amazon</li>
+                        <li>Sell under Amazon Accelerator</li>
+                        <li>Protect and Build Your Brand</li>
+                        <li>Amazon Global Selling</li>
+                        <li>Supply to Amazon</li>
+                        <li>Become an Affiliate</li>
+                        <li>Fulfillment by Amazon</li>
+                        <li>Advertise Your Products</li>
+                        <li>Amazon Pay on Merchants</li>
+                    </ul>
+                </div>
+
+                <!-- Column 4 -->
+                <div>
+                    <h3 class="font-bold mb-2">Let Us Help You</h3>
+                    <ul class="space-y-1 text-gray-300">
+                        <li>Your Account</li>
+                        <li>Returns Centre</li>
+                        <li>Recalls and Product Safety Alerts</li>
+                        <li>100% Purchase Protection</li>
+                        <li>Amazon App Download</li>
+                        <li>Help</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Divider -->
+        <div class="border-t border-gray-600"></div>
+
+        <!-- Bottom footer -->
+        <div class="max-w-6xl mx-auto px-6 py-6 flex flex-col md:flex-row items-center justify-center gap-6">
+
+            <!-- Amazon logo -->
+            <img src="./assets/amazon_logo.png" alt="Amazon" class="h-8">
+
+            <!-- Language & country -->
+            <div class="flex gap-3 text-sm text-gray-300">
+                <button class="border border-gray-500 px-3 py-1 rounded">
+                    🌐 English
+                </button>
+                <button class="border border-gray-500 px-3 py-1 rounded flex items-center gap-1">
+                    🇮🇳 India
+                </button>
+            </div>
+
+        </div>
+    </footer>
+
+
+</body>
+
+</html>
